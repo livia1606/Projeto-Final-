@@ -30,9 +30,9 @@ Vetor final (GLCM + Gabor): **57 características** por imagem. Foi feito també
 Matriz de confusão, precisão, recall, F1-score, suporte e acurácia, calculados no conjunto de teste.
 
 ## Links
-- **Repositório (código e vídeo, sem o dataset):** <LINK>
-- **Vídeo de apresentação:** <LINK>
-- **Dataset utilizado:** <LINK>
+- **Repositório (código e vídeo, sem o dataset):** <https://github.com/livia1606/Projeto-Final->
+- **Vídeo de apresentação:** <https://drive.google.com/file/d/1F1jWwi1H1CPq2GiK6ur6-weRYyocvLft/view?usp=drivesdk>
+- **Dataset utilizado:** <https://www.kaggle.com/datasets/tarandeep97/covid19-normal-posteroanteriorpa-xrays>
 
 ## Resultados
 Resultados do conjunto de teste da melhor configuração:
